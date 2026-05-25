@@ -1,0 +1,13 @@
+Artificial Intelligence engineering combines software engineering with machine learning systems. Modern AI applications often use Retrieval Augmented Generation (RAG) to provide accurate and context-aware answers.
+
+A RAG system usually consists of five major components: document ingestion, chunking, embedding generation, vector storage, and retrieval. During ingestion, documents such as PDFs, text files, or webpages are loaded into the system. The documents are then split into smaller chunks because large language models perform better with smaller contextual sections.
+
+Embeddings are numerical vector representations of semantic meaning. Similar pieces of text generate vectors that are mathematically close to each other. OpenAI's text-embedding-3-small model is commonly used for lightweight embedding generation.
+
+Vector databases such as ChromaDB, Pinecone, and Weaviate store embeddings efficiently and allow similarity search. Cosine similarity is one of the most popular methods for comparing embeddings.
+
+When a user asks a question, the query is converted into an embedding. The vector database retrieves the most semantically similar chunks. These retrieved chunks are then sent to a large language model to generate a final response.
+
+Chunk overlap is important because it preserves context between chunks. Without overlap, important information may be split incorrectly.
+
+Production AI systems often include metadata filtering, reranking, caching, observability, and hybrid search to improve retrieval quality and performance.
